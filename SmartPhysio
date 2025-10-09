@@ -1,0 +1,92 @@
+# 🩺 SmartPhysio Website – Software Testing Project
+
+Welcome to the **SmartPhysio Website Testing Repository**.  
+This project showcases the **manual and automation testing process** performed for the *SmartPhysio* web application — a healthcare platform designed to help physiotherapists and patients manage appointments, progress, and therapy records efficiently.
+
+---
+
+## 📘 Project Overview
+**Objective:**  
+To ensure the SmartPhysio web application meets its functional and usability requirements through systematic manual and automation testing.
+
+**Testing Focus:**  
+- Functional Testing  
+- Usability Testing  
+- Performance Testing  
+- Regression Testing  
+
+---
+
+## 🧭 Project Structure
+| Folder | Description |
+|--------|--------------|
+| **TestCases/** | Contains detailed manual test cases for all modules |
+| **BugReports/** | Includes reported bugs with severity, priority, and screenshots |
+| **TestPlans/** | Test plan defining testing strategy, scope, and approach |
+| **Screenshots/** | Evidence of test execution and bug captures |
+
+---
+
+## 🧪 Tools & Technologies Used
+| Type | Tool |
+|------|------|
+| Test Management | Excel, Jira |
+| Bug Tracking | Bugzilla |
+| Automation | Selenium |
+| Performance | JMeter |
+| Documentation | MS Word, Excel |
+
+---
+
+## ⚙️ Modules Tested
+1. Login & Registration  
+2. Profile Management  
+3. Appointment Scheduling  
+4. Dashboard and Reports  
+5. Admin Controls  
+
+---
+
+## 🧩 Sample Bug Report
+| Bug ID | Module | Bug Title | Severity | Priority | Status |
+|--------|---------|------------|-----------|-----------|----------|
+| BUG001 | Login Page | Login not working | Major | High | New |
+| BUG002 | Registration | Weak password accepted | Minor | Medium | New |
+
+> Full details available in: `/BugReports/SmartPhysio_BugReport_Complete.xlsx`
+
+---
+
+## 👩‍💻 Tester Information
+**Name:** Mariya James  
+**Role:** Software Tester (Manual & Automation)  
+**Duration:** jan 2025  
+**Institute:** Right soft
+
+---
+
+## 🏁 Project Status
+| Category | Status |
+|-----------|----------|
+| Manual Testing | ✅ Completed |
+| Automation Testing | ⚙️ In Progress |
+| Bug Reporting | 🐞 Ongoing |
+
+---
+
+## 📢 About This Repository
+This repository serves as a **testing portfolio project**, demonstrating:
+- Real-world testing documentation skills  
+- Practical knowledge of test design and defect management  
+- Familiarity with software testing tools and methodologies  
+
+> 💡 *Created to showcase manual and automation testing capabilities for the SmartPhysio web application.*
+
+---
+
+## 📎 Contact
+If you'd like to connect or collaborate:
+- 📧 **Email:** mariyajames@example.com 
+- 💼 **LinkedIn:** [linkedin.com/in/mariyajames]
+
+---
