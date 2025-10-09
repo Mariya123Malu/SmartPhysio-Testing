@@ -1,0 +1,30 @@
+# 🧩 Test Cases – SmartPhysio Website
+
+This folder contains detailed **manual test cases** created for the **SmartPhysio web application** to verify its functionality, usability, and reliability.
+
+Each test case includes:
+- Test Case ID  
+- Module name  
+- Test steps  
+- Expected and actual results  
+- Pass/Fail status
+
+## 📂 File Included
+| File Name | Description |
+|------------|--------------|
+| **SmartPhysio_Manual_TestCases.xlsx** | Contains all the manual test cases executed during testing |
+
+## 🧠 Key Modules Tested
+1. Login and Registration  
+2. Profile Management  
+3. Appointment Scheduling  
+4. Dashboard and Reports  
+5. Admin Management  
+
+## 🧪 Tools Used
+- Excel for documentation  
+- Bugzilla & Jira for defect tracking  
+
+**Tester:** Mariya James  
+**Date:** jan 2025  
+**Institute:** Right Soft
