@@ -1,0 +1,28 @@
+# 🗂️ Test Plan – SmartPhysio Website
+
+This folder contains the **Test Plan document** for the SmartPhysio website testing project.  
+It defines the **testing objectives, scope, strategy, schedule, and responsibilities**.
+
+## 📂 File Included
+| File Name | Description |
+|------------|--------------|
+| **SmartPhysio_TestPlan.docx** | Complete test plan outlining project testing details |
+
+## 🧭 Test Plan Overview
+- **Objective:** To validate the functionality and performance of the SmartPhysio web app.  
+- **Scope:** Covers login, registration, appointment, profile, and dashboard modules.  
+- **Testing Type:** Functional, Usability, and Performance Testing.  
+- **Test Tools:** Jira, Bugzilla, Selenium, and JMeter.  
+- **Tester:** Mariya James  
+
+## 📅 Timeline
+| Activity | Duration |
+|-----------|-----------|
+| Test Planning | 2 Days |
+| Test Case Design | 3 Days |
+| Test Execution | 4 Days |
+| Bug Reporting | Ongoing |
+
+---
+
+> 💡 *This document serves as the foundation for all manual and automation testing activities.*
